@@ -12,9 +12,3 @@
 | **SUNAA CRM** | Bandeja multicanal, pipeline y cotizaciones para una agencia digital que cofundé. | [sunaa.cl](https://sunaa.cl) · [Documentación](https://github.com/AlanBerrios/sunaa-case-study) |
 | **MorfoEduca** | Plataforma de cursos de anatomía con acceso por curso y pagos. | [morfoeduca.com](https://morfoeduca.com) |
 | **Costa Ya** | App de delivery y logística para el litoral central. | [costa-ya.vercel.app](https://costa-ya.vercel.app) |
-
-## Actividad
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlanBerrios&theme=github-compact&hide_border=true&area=true" alt="Gráfico de actividad de commits" />
-</p>
