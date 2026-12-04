@@ -13,7 +13,7 @@
 ## 👤 About Me
 
 - Civil Computer Engineering student at USACH (Universidad de Santiago de Chile), one course away from my degree.
-- I enjoy working with people who have a real problem: understanding what they need and turning it into reality.
+- I enjoy working with people who have a real problem and understanding what they need and turning it into reality.
 - I want to build things people actually use, not just things that work in a demo.
 - Right now I'm learning how AI agents should use tools, when they should ask for permission, and how they fail.
 
