@@ -1,7 +1,7 @@
 <h1 align="center">Alan Berrios</h1>
 <p align="center"><em>Construyo productos y averiguo por qué se rompen.</em></p>
 
-Estudio Ingeniería Civil Informática en la USACH. Entre clases, paso el tiempo en tres cosas: escribir software que alguien usa, enseñar a un modelo a no inventar, y entender por qué algo falla justo cuando parecía funcionar.
+Estudio Ingeniería Civil Informática en la USACH. Me interesa escribir software que alguien usa, enseñar a un modelo a no inventar y entender por qué algo falla justo cuando parecía funcionar.
 
 ---
 
@@ -14,39 +14,34 @@ App Android local-first para organizar el día: tareas, horarios, rutinas, hábi
 ![Android](https://img.shields.io/badge/Android-7%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Estado](https://img.shields.io/badge/estado-versi%C3%B3n%20de%20revisi%C3%B3n-555555?style=flat-square)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AlanBerrios/LIFEOS-releases/main/assets/screenshots/hoy.png" width="220" alt="Pantalla Hoy de LifeOS" />
-  <img src="https://raw.githubusercontent.com/AlanBerrios/LIFEOS-releases/main/assets/screenshots/tareas.png" width="220" alt="Tareas de LifeOS" />
-  <img src="https://raw.githubusercontent.com/AlanBerrios/LIFEOS-releases/main/assets/screenshots/habitos.png" width="220" alt="Hábitos de LifeOS" />
-</p>
-
 [Descargar la última versión](https://github.com/AlanBerrios/LIFEOS-releases/releases/latest) · [Arquitectura](https://github.com/AlanBerrios/LIFEOS-releases/tree/main/docs) · [Roadmap](https://github.com/AlanBerrios/LIFEOS-releases/blob/main/docs/roadmap.md) · [Historial](https://github.com/AlanBerrios/LIFEOS-releases/blob/main/CHANGELOG.md)
 
 ---
 
-## Qué estoy construyendo
+## Otros proyectos
 
-- **Un CRM con agentes** para una agencia digital que cofundé. El agente propone acciones; el servidor valida topes y permisos; una persona confirma lo que tiene consecuencias.
-- **Plataformas para clientes**: un curso online de anatomía con pagos, acceso por curso y un asistente con citas verificadas; una app de delivery para el litoral central con tiempo real y notificaciones push. Los repositorios de clientes son privados.
-- **Sitios y herramientas más pequeños** cuando el problema lo pide.
+- **SUNAA CRM**: sistema interno de una agencia digital que cofundé, con bandeja multicanal, pipeline, cotizaciones y un agente de IA que propone acciones y deja registro de cada una. [Documentación](https://github.com/AlanBerrios/sunaa-case-study) · [sunaa.cl](https://sunaa.cl)
+- **MorfoEduca**: plataforma de cursos de anatomía con acceso por curso, pagos y un asistente con citas verificadas. [morfoeduca.com](https://morfoeduca.com)
+- **Costa Ya**: app de delivery y logística para el litoral central, con tiempo real y notificaciones push.
 
-## Lo que me obsesiona
+Los repositorios de estos proyectos son privados. Lo que sí puedo mostrar, lo documento aquí.
 
-- **Agentes que hacen algo útil y se detienen a tiempo.** Qué herramientas exponer, cuándo pedir confirmación, qué hacer cuando el modelo se equivoca.
-- **Datos personales bien tratados.** Aislamiento por fila en la base, permisos por rol, secretos fuera del código, exportaciones que no filtran claves.
-- **Cuándo no necesitas un backend.** LIFEOS funciona completo en el teléfono; la nube es opcional y sale solo con consentimiento.
-- **Integraciones que no salen en los tutoriales**: webhooks que llegan dos veces, calendarios con zonas horarias, notificaciones que el sistema operativo decide no entregar.
+## Qué me interesa
 
-## Cómo trabajo
+- Agentes que hacen algo útil y se detienen cuando deben: qué herramientas exponer, cuándo pedir confirmación, qué hacer cuando el modelo se equivoca.
+- Datos personales bien tratados: aislamiento por fila en la base, permisos por rol, secretos fuera del código.
+- Cuándo no hace falta un backend. LIFEOS funciona completo en el teléfono; la nube es opcional.
+- Las partes difíciles de las integraciones: webhooks que llegan dos veces, calendarios con zonas horarias, notificaciones que el sistema decide no entregar.
 
-- Escribo la decisión antes del código cuando cuesta cambiarla después. Las decisiones viven como ADR.
-- Lo que no puedo publicar (código de clientes) se queda privado. Lo que sí puedo, lo documento: arquitectura, diagramas, capturas y lecciones.
-- Cada versión de una app sale con notas de cambio, hash del archivo y una lista honesta de lo que todavía no funciona.
+## Cómo lo hago
 
-## Ahora mismo
+- Escribo la decisión cuando cuesta cambiarla después. Las decisiones viven en la documentación de cada proyecto.
+- Cada versión sale con notas de cambio y con una lista de lo que todavía no funciona.
 
-- Validando LIFEOS en un teléfono físico: arranque, notificaciones y restauración de copias.
-- Escribiendo el caso de estudio de arquitectura del CRM, sin código.
+## Ahora
+
+- Validando LIFEOS en un teléfono físico.
+- Ordenando la documentación del CRM de SUNAA.
 
 ## Contacto
 
