@@ -1,47 +1,25 @@
 <p align="center">
-  <img src="banner.svg" alt="Alan Berrios: construyo productos y averiguo por qué se rompen" width="100%" />
+  <img src="banner.svg" alt="Alan Berrios" width="720" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/AlanBerrios/LIFEOS-releases?include_prereleases&style=flat-square&label=LIFEOS&color=8FBF00" alt="Última versión de LIFEOS" />
-  <img src="https://img.shields.io/github/last-commit/AlanBerrios/LIFEOS-releases?style=flat-square&label=%C3%BAltima%20actualizaci%C3%B3n&color=555555" alt="Última actualización" />
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=white" alt="React%20Native" /><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" /><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=000000" alt="Supabase" /><img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /><img src="https://img.shields.io/badge/Gemini-1A73E8?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
----
+<br/>
 
-## Lo que estoy construyendo
+| Proyecto | Qué es | Enlaces |
+| :-- | :-- | :-- |
+| **LIFEOS** | App Android para organizar el día. Sin cuenta y sin nube obligatoria. | [Descargar](https://github.com/AlanBerrios/LIFEOS-releases/releases/latest) · [Docs](https://github.com/AlanBerrios/LIFEOS-releases/tree/main/docs) · <img src="https://img.shields.io/github/downloads/AlanBerrios/LIFEOS-releases/total?style=flat-square&label=descargas&color=8FBF00" alt="Descargas" /> |
+| **SUNAA CRM** | Bandeja multicanal, pipeline y cotizaciones para una agencia digital que cofundé. | [sunaa.cl](https://sunaa.cl) · [Documentación](https://github.com/AlanBerrios/sunaa-case-study) |
+| **MorfoEduca** | Plataforma de cursos de anatomía con acceso por curso y pagos. | [morfoeduca.com](https://morfoeduca.com) |
+| **Costa Ya** | App de delivery y logística para el litoral central. | [costa-ya.vercel.app](https://costa-ya.vercel.app) |
 
-| | |
-|---|---|
-| **LIFEOS**<br/>App Android local-first para organizar el día: tareas, rutinas, hábitos y notas en una sola línea de tiempo. Sin cuenta y sin nube obligatoria. | **SUNAA CRM**<br/>Bandeja multicanal, pipeline y cotizaciones para una agencia que cofundé. El agente propone, el servidor decide. |
-| `Expo` `React Native` `TypeScript` | `Next.js` `Supabase` `Gemini` |
-| [Descargar](https://github.com/AlanBerrios/LIFEOS-releases/releases/latest) · [Arquitectura](https://github.com/AlanBerrios/LIFEOS-releases/tree/main/docs) | [sunaa.cl](https://sunaa.cl) · [Documentación técnica](https://github.com/AlanBerrios/sunaa-case-study) |
-| **MorfoEduca**<br/>Plataforma de cursos de anatomía con acceso por curso, pagos y un asistente que cita sus fuentes. | **Costa Ya**<br/>App de delivery y logística para el litoral central, con pedidos en tiempo real y notificaciones push. |
-| `Laravel` `WooCommerce` `Webhooks` | `React` `Supabase` `Edge Functions` |
-| [morfoeduca.com](https://morfoeduca.com) | [costa-ya.vercel.app](https://costa-ya.vercel.app) |
-
----
-
-## Lo que me tiene pensando
-
-- Agentes que se detienen a tiempo: qué herramientas exponer, cuándo pedir confirmación, qué hacer cuando el modelo se equivoca.
-- Datos personales tratados con el mismo cuidado que los propios: aislamiento por fila, permisos por rol, secretos fuera del código.
-- Cuándo sobra un backend. LIFEOS funciona completo en el teléfono, y la nube es opcional.
-- Las partes feas de las integraciones: webhooks que llegan dos veces, calendarios con zonas horarias, notificaciones que el sistema decide no entregar.
-
-## Cómo trabajo
-
-- Escribo la decisión cuando cuesta cambiarla después. Las decisiones viven junto a cada proyecto.
-- El código de clientes se queda privado. Lo que sí puedo mostrar, lo explico aquí.
-- Cada versión sale con notas de cambio y con una lista de lo que todavía no funciona.
-
-## Ahora
-
-- Probando LIFEOS en un teléfono físico.
-- Ordenando la documentación técnica del CRM de SUNAA.
-
----
+<br/>
 
 <p align="center">
-  <sub>Estudio Ingeniería Civil Informática en la USACH · <a href="https://linkedin.com/in/alanberrios">LinkedIn</a></sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animación de contribuciones" src="dist/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
