@@ -12,21 +12,21 @@
 
 ## 👤 About Me
 
-- Civil Computer Engineering student at USACH (Universidad de Santiago de Chile).
-- I like building things people use every day: a CRM, a delivery app, an Android app for organizing the day.
-- I enjoy the parts of integrations that tutorials skip: webhooks that arrive twice, time zones, notifications the system decides not to deliver.
-- I'm learning how agents should use tools, ask for permission, and recover from their own mistakes.
-- Most of my client work is private, so I write up the decisions instead of publishing the code.
+- Civil Computer Engineering student at USACH (Universidad de Santiago de Chile), one course away from my degree.
+- I like the moment an idea stops being a prototype and someone uses it every day.
+- I like finding out why things break, especially when they worked yesterday.
+- I enjoy working with people who have a real problem: understanding what they need before writing a line of code.
+- Right now I'm learning how AI agents should use tools, when they should ask for permission, and how they fail.
 
 ---
 
 ## 🛠️ What I'm Working On
 
-- **[LIFEOS](https://github.com/AlanBerrios/LIFEOS-releases)**: a local-first Android app to organize the day: tasks, routines, habits and notes. Built with Expo and React Native.
-- **SUNAA CRM**: multichannel inbox, pipeline and quotes for a digital agency I co-founded. An AI agent proposes actions; the server validates them. [sunaa.cl](https://sunaa.cl)
-- **MorfoEduca**: anatomy course platform with per-course access, payments, and an AI assistant that cites its sources. [morfoeduca.com](https://morfoeduca.com)
-- **Costa Ya**: delivery and logistics app for the central coast of Chile, with real-time orders and push notifications. [costa-ya.vercel.app](https://costa-ya.vercel.app)
-- **Sermainge**: corporate website for an industrial services company, built with Astro and Three.js. [sermainge.cl](https://sermainge.cl)
+- **LIFEOS**: local-first Android app for planning the day. Expo SDK 54, React Native, TypeScript, Zustand and Expo Router. Scheduling and reminders run on-device with expo-notifications. Optional assistant on Gemini, with the user's own key kept in secure storage. [Download](https://github.com/AlanBerrios/LIFEOS-releases)
+- **SUNAA CRM**: multichannel inbox, pipeline and quotes for a digital agency. Next.js 16 with the App Router, Supabase Auth and Postgres with Row Level Security, Google Calendar sync, and scheduled jobs with pg_cron. The Gemini agent uses function calling, and the server checks every action (price caps, rate limits, confirmation for sensitive steps). [sunaa.cl](https://sunaa.cl)
+- **MorfoEduca**: anatomy course platform with SSO, Webpay Plus and PayPal payments, and webhooks to WooCommerce. Laravel backend, protected video, and an AI tutor on Gemini that returns structured JSON with verified citations. [morfoeduca.com](https://morfoeduca.com)
+- **Costa Ya**: real-time delivery and logistics PWA. React, TypeScript and Supabase Realtime, Web Push notifications from Edge Functions, and Google Maps routing. [costa-ya.vercel.app](https://costa-ya.vercel.app)
+- **Sermainge**: corporate site built with Astro, Three.js 3D models and technical SEO. [sermainge.cl](https://sermainge.cl)
 
 ---
 
