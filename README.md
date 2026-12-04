@@ -77,7 +77,6 @@
   <img src="https://img.shields.io/badge/Function_Calling-111111?style=flat-square" alt="Function Calling" />
   <img src="https://img.shields.io/badge/MCP-111111?style=flat-square" alt="MCP" />
   <img src="https://img.shields.io/badge/RAG-111111?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-111111?style=flat-square" alt="Prompt Engineering" />
 </p>
 
 <h4>☁️ Cloud & DevOps</h4>
