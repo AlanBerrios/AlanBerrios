@@ -1,52 +1,53 @@
-# Alan Berrios
+<h1 align="center">Alan Berrios</h1>
+<p align="center"><em>Construyo productos y averiguo por qué se rompen.</em></p>
 
-**Full Stack · IA aplicada · Automatización · Producto**
-
-Estudiante de Ingeniería Civil en Informática (USACH), a un ramo de la licenciatura. Construyo productos digitales que funcionan en producción: un CRM con agentes de IA, plataformas web para clientes, una app de logística y una app Android propia.
-
-Me interesa la frontera entre el modelo y el producto: qué puede hacer un agente, qué no debe hacer y cómo se verifica antes de llegar a un cliente.
+Estudio Ingeniería Civil Informática en la USACH. Entre clases, paso el tiempo en tres cosas: escribir software que alguien usa, enseñar a un modelo a no inventar, y entender por qué algo falla justo cuando parecía funcionar.
 
 ---
 
-## Qué construyo
+## LIFEOS
 
-- **Productos web en producción** con Next.js, TypeScript, Supabase, Laravel y Astro.
-- **Agentes de IA con function calling** y controles validados en servidor: confirmaciones humanas, topes, cortes ante fallos y respuestas deterministas cuando corresponde.
-- **Integraciones reales** con WhatsApp, Google Calendar, pasarelas de pago, Google Maps y notificaciones push.
-- **Aplicaciones móviles** con React Native y Expo.
+App Android local-first para organizar el día: tareas, horarios, rutinas, hábitos y notas en una sola línea de tiempo. Sin cuenta y sin nube obligatoria.
 
----
+![Expo](https://img.shields.io/badge/Expo-SDK%2054-000020?style=flat-square&logo=expo)
+![React Native](https://img.shields.io/badge/React%20Native-TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Android](https://img.shields.io/badge/Android-7%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Estado](https://img.shields.io/badge/estado-versi%C3%B3n%20de%20revisi%C3%B3n-555555?style=flat-square)
 
-## Proyectos destacados
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AlanBerrios/LIFEOS-releases/main/assets/screenshots/hoy.png" width="220" alt="Pantalla Hoy de LifeOS" />
+  <img src="https://raw.githubusercontent.com/AlanBerrios/LIFEOS-releases/main/assets/screenshots/tareas.png" width="220" alt="Tareas de LifeOS" />
+  <img src="https://raw.githubusercontent.com/AlanBerrios/LIFEOS-releases/main/assets/screenshots/habitos.png" width="220" alt="Hábitos de LifeOS" />
+</p>
 
-### LIFEOS: app Android de productividad personal
-App local-first para organizar el día: línea de tiempo, tareas, rutinas, eventos, notificaciones y métricas personales.
-- Stack: React Native, Expo, TypeScript.
-- Estado: versión de revisión 4.7.0, distribuida como APK. Pendiente la publicación en Google Play.
-- [Descargar y notas de versión](https://github.com/AlanBerrios/LIFEOS-releases)
-
-### Productos en producción
-- **SUNAA Digital:** CRM con agente comercial y landing corporativa. [sunaa.cl](https://sunaa.cl)
-- **Plataforma educativa** con SSO, pagos y asistente de IA.
-- **App de delivery y logística** para el litoral central, con tiempo real y notificaciones.
-- **Sitio corporativo** para una empresa de ingeniería industrial, con Astro y modelos 3D.
-
-> Los repositorios de clientes y de proyectos en dupla son privados por confidencialidad. Puedo compartir arquitectura y decisiones bajo solicitud.
+[Descargar la última versión](https://github.com/AlanBerrios/LIFEOS-releases/releases/latest) · [Arquitectura](https://github.com/AlanBerrios/LIFEOS-releases/tree/main/docs) · [Roadmap](https://github.com/AlanBerrios/LIFEOS-releases/blob/main/docs/roadmap.md) · [Historial](https://github.com/AlanBerrios/LIFEOS-releases/blob/main/CHANGELOG.md)
 
 ---
 
-## Stack actual
+## Qué estoy construyendo
 
-TypeScript · JavaScript · Next.js · React · React Native · Expo · Node.js · Laravel · Astro · Supabase · PostgreSQL · Docker · GitHub Actions · Vercel · APIs de LLM · MCP
+- **Un CRM con agentes** para una agencia digital que cofundé. El agente propone acciones; el servidor valida topes y permisos; una persona confirma lo que tiene consecuencias.
+- **Plataformas para clientes**: un curso online de anatomía con pagos, acceso por curso y un asistente con citas verificadas; una app de delivery para el litoral central con tiempo real y notificaciones push. Los repositorios de clientes son privados.
+- **Sitios y herramientas más pequeños** cuando el problema lo pide.
 
----
+## Lo que me obsesiona
 
-## Intereses
+- **Agentes que hacen algo útil y se detienen a tiempo.** Qué herramientas exponer, cuándo pedir confirmación, qué hacer cuando el modelo se equivoca.
+- **Datos personales bien tratados.** Aislamiento por fila en la base, permisos por rol, secretos fuera del código, exportaciones que no filtran claves.
+- **Cuándo no necesitas un backend.** LIFEOS funciona completo en el teléfono; la nube es opcional y sale solo con consentimiento.
+- **Integraciones que no salen en los tutoriales**: webhooks que llegan dos veces, calendarios con zonas horarias, notificaciones que el sistema operativo decide no entregar.
 
-Agentes de IA · Automatización de procesos · Integraciones con terceros · Tiempo real (WebSocket, notificaciones push) · Seguridad en el diseño (permisos, RLS, validación en servidor)
+## Cómo trabajo
 
----
+- Escribo la decisión antes del código cuando cuesta cambiarla después. Las decisiones viven como ADR.
+- Lo que no puedo publicar (código de clientes) se queda privado. Lo que sí puedo, lo documento: arquitectura, diagramas, capturas y lecciones.
+- Cada versión de una app sale con notas de cambio, hash del archivo y una lista honesta de lo que todavía no funciona.
+
+## Ahora mismo
+
+- Validando LIFEOS en un teléfono físico: arranque, notificaciones y restauración de copias.
+- Escribiendo el caso de estudio de arquitectura del CRM, sin código.
 
 ## Contacto
 
-- LinkedIn: [linkedin.com/in/alanberrios](https://linkedin.com/in/alanberrios)
+[linkedin.com/in/alanberrios](https://linkedin.com/in/alanberrios)
